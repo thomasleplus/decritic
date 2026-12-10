@@ -2,7 +2,7 @@
 
 Remove diacritics (accents)
 
-[![Go](https://github.com/thomasleplus/decritic/workflows/Go/badge.svg)](https://github.com/thomasleplus/decritic/actions?query=workflow:"Go")
+[![Go](https://github.com/thomasleplus/decritic/actions/workflows/go.yml/badge.svg?branch=main)](https://github.com/thomasleplus/decritic/actions?query=workflow:"Go"+branch:main)
 
 ## Installation
 
